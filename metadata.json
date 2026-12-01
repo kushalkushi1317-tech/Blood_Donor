@@ -1,0 +1,6 @@
+{
+  "name": "LifeDrop – Blood Donor Finder",
+  "description": "Connect with eligible volunteer blood donors and hospitals across India in emergencies. Search donors by blood group, state, and district.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
